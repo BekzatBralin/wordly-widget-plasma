@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "you@example.com",
+                "Name": "You"
+            }
+        ],
+        "Category": "Games",
+        "Description": "Вордли на русском — угадай слово за 6 попыток",
+        "Icon": "applications-games",
+        "Id": "com.example.wordly",
+        "License": "GPL-2.0-or-later",
+        "Name": "Вордли",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
